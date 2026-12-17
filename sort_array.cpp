@@ -79,6 +79,5 @@ int main()
   cout << "\nArray after sorting:" << endl;
   // Hint: Print the first 10-20 elements to verify they're now in order (should be 1, 2, 3, ...)
     for(int i = 0; i < 100; i++) { cout << numbers[i] << " "; }
-    cout << endl;
   return 0;
 }
